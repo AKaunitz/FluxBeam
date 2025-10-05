@@ -1,0 +1,1 @@
+draw_sprite(endGame, 0, 400, 300);
